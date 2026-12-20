@@ -1,0 +1,3 @@
+#!/bin/sh
+d=$(cd "$(dirname "$0")" && pwd)
+exec "$d/_run" arp-scan --ouifile="$d/share/arp-scan/ieee-oui.txt" "$@"

@@ -1,0 +1,9 @@
+# Personal identity of a specific NAS (keep it out of a shared repo)
+mbwe.conf
+# Run logs
+logs/
+# Unpacked firmware (rebuilt automatically from firmware/*.img; rootfs is 100 MiB)
+firmware/extracted-*/
+.DS_Store
+# Downloaded firmware images (WD property, fetched by scripts/fw-download.sh)
+firmware/*.img

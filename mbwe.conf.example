@@ -1,0 +1,4 @@
+# Copy to mbwe.conf and fill in from the label under the NAS case.
+MBWE_SERIAL=WU2NCxxxxxxx        # "S/N" on the NAS label (the box, not a disk)
+MBWE_MODEL=WDH2NC               # WDH2NC = two-bay (MBWE II), WDH1NC = one-bay (MBWE I)
+MAC_ADDRS="00:90:A9:xx:xx:xx"   # "MAC" on the NAS label

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Runs a bundled tool through the bundled musl loader, so nothing needs to be installed.
+# Called through the per-tool wrappers in this folder (mdadm, lsblk, tcpdump, arp-scan).
+here=$(cd "$(dirname "$0")" && pwd)
+tool=$1; shift
+exec "$here/lib/ld-musl-x86_64.so.1" --library-path "$here/lib" "$here/libexec/$tool" "$@"
